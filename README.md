@@ -48,15 +48,7 @@ A passionate problem solver and full-stack developer (Java Spring Boot) with a s
 
 ### 📊 GitHub Stats  
 <p>
-<img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=sakibee&show_icons=true&locale=en&layout=compact" alt="sakibee" />
-</p>
-
-<p>
 <img align="center" src="https://github-readme-stats.vercel.app/api?username=sakibee&show_icons=true&locale=en" alt="sakibee" />
-</p>
-
-<p>
-<img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=sakibee" alt="sakibee" />
 </p>
 
 ---
